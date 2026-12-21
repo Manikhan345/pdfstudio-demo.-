@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free PDF to Word Converter</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- PDF to Word converter interface goes here -->
+  <div class="app">
+    <header class="hero">
+      <div class="logo">PDF<span>→</span>WORD</div>
+      <div class="tag">FREE ONLINE CONVERTER</div>
+      <h1>Convert PDF to <span>Word</span></h1>
+      <p>Turn your PDF documents into editable Word files in just a few clicks.</p>
+    </header>
+
+    <main class="panel">
+      <div class="upload-area" id="dropArea">
+        <div class="upload-icon">↑</div>
+        <h2>Upload your PDF file</h2>
+        <p>Drag and drop your PDF here, or browse your device.</p>
+        <label class="browse-btn" for="pdfFile">Choose PDF File</label>
+        <input type="file" id="pdfFile" accept="application/pdf,.pdf">
+        <small>Supported format: PDF</small>
+      </div>
+
+      <div class="file-card hidden" id="fileCard">
+        <div class="file-icon">PDF</div>
+        <div class="file-details">
+          <strong id="fileName">document.pdf</strong>
+          <span id="fileSize">0 KB</span>
+        </div>
+        <button class="remove-btn" id="removeFile">×</button>
+      </div>
+
+      <div class="progress-section hidden" id="progressSection">
+        <div class="progress-top">
+          <span id="progressStatus">Preparing your document...</span>
+          <strong id="progressPercent">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="progressBar"></div>
+        </div>
+      </div>
+
+      <button class="convert-btn" id="convertButton" disabled>
+        Convert PDF to Word →
+      </button>
+
+      <div class="result hidden" id="result">
+        <div class="success-icon">✓</div>
+        <h3>Your Word document is ready!</h3>
+        <p id="resultInfo"></p>
+        <button class="download-btn" id="downloadButton">
+          ↓ Download Word Document
+        </button>
+      </div>
+
+      <div class="note">
+        This demo extracts text from PDF files and creates an editable Word document.
+        Complex layouts and images may not be preserved.
+      </div>
+    </main>
+
+    <section class="features">
+      <h2>Simple PDF to Word conversion</h2>
+      <div class="feature-grid">
+        <div class="feature">
+          <div>⚡</div>
+          <h3>Quick conversion</h3>
+          <p>Extract text and create a Word document in a few steps.</p>
+        </div>
+        <div class="feature">
+          <div>🔒</div>
+          <h3>Private processing</h3>
+          <p>Your PDF is processed directly in your browser in this demo.</p>
+        </div>
+        <div class="feature">
+          <div>📝</div>
+          <h3>Editable Word file</h3>
+          <p>Download your extracted text in an editable DOCX file.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+  Built with <a href="https://serpmason.com/" target="_blank" rel="noopener noreferrer">SERPMason</a>.
+  Explore more free <a href="https://pdfsstudio.com/" target="_blank" rel="noopener noreferrer">More PDF Tools</a>.
+</footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
+  <script src="./script.js"></script>
+
+</body>
+</html>
